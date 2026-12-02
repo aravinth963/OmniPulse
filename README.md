@@ -118,3 +118,4 @@ pytest -v
 - Uploaded CSV batches are stored in `st.session_state` for the active browser session only (not persisted to a database or object storage).
 - Each confirmed upload replaces the active uploaded batch rather than stacking multiple historical batches.
 - The historical dataset ends in December 2011; uploaded batches simulate incremental feeds.
+# OmniPulse
