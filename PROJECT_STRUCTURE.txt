@@ -1,0 +1,42 @@
+omnipulse/
+├── app.py
+├── requirements.txt
+├── README.md
+├── AGENTS.md
+├── description.md
+├── prd.md
+├── implementation.md
+├── prompt.md
+├── .streamlit/
+│   └── config.toml
+├── data/
+│   ├── .gitkeep
+│   └── README.md
+├── src/
+│   ├── __init__.py
+│   ├── config.py
+│   ├── data_loader.py
+│   ├── validation.py
+│   ├── transformations.py
+│   ├── metrics.py
+│   ├── insights.py
+│   ├── anomaly.py
+│   └── charts.py
+├── pages/
+│   ├── 1_Executive_Overview.py
+│   ├── 2_Data_Ingestion.py
+│   ├── 3_Data_Quality.py
+│   ├── 4_Business_Insights.py
+│   └── 5_Anomaly_Monitor.py
+├── tests/
+│   ├── test_validation.py
+│   ├── test_transformations.py
+│   └── test_metrics.py
+└── .agent/
+    └── skills/
+        ├── streamlit-lightweight/
+        │   └── SKILL.md
+        ├── retail-data-pipeline/
+        │   └── SKILL.md
+        └── data-quality-analytics/
+            └── SKILL.md
